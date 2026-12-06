@@ -1,0 +1,52 @@
+[
+  {
+    "id": "demo-hires-24-192",
+    "title": "Demo Hi-Res Studio Master (24-bit / 192 kHz)",
+    "artist": "LastWave Reference",
+    "album": "Hi-Res Audio Reference Collection",
+    "duration": 215,
+    "artworkURL": "https://raw.githubusercontent.com/Clash-Projects/LastWave-Native/main/assets/lastwave_logo.png",
+    "variants": [
+      {
+        "quality": "hi_res",
+        "url": "https://example.com/audio/demo-24bit-192khz.flac",
+        "format": "flac",
+        "codec": "flac",
+        "bitDepth": 24,
+        "sampleRate": 192000,
+        "bitrate": 9216,
+        "atmos": false
+      },
+      {
+        "quality": "lossless",
+        "url": "https://example.com/audio/demo-16bit-44khz.flac",
+        "format": "flac",
+        "codec": "flac",
+        "bitDepth": 16,
+        "sampleRate": 44100,
+        "bitrate": 1411,
+        "atmos": false
+      }
+    ]
+  },
+  {
+    "id": "demo-hires-24-96",
+    "title": "Demo Hi-Res Master (24-bit / 96 kHz)",
+    "artist": "LastWave Reference",
+    "album": "Hi-Res Audio Reference Collection",
+    "duration": 184,
+    "artworkURL": "https://raw.githubusercontent.com/Clash-Projects/LastWave-Native/main/assets/lastwave_logo.png",
+    "variants": [
+      {
+        "quality": "hi_res",
+        "url": "https://example.com/audio/demo-24bit-96khz.flac",
+        "format": "flac",
+        "codec": "flac",
+        "bitDepth": 24,
+        "sampleRate": 96000,
+        "bitrate": 4608,
+        "atmos": false
+      }
+    ]
+  }
+]

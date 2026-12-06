@@ -1,0 +1,19 @@
+{
+  "name": "lastwave-lossless-addon",
+  "version": "1.0.0",
+  "description": "Custom Lossless & Hi-Res Audio Addon for LastWave (Vercel-ready)",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.ts",
+    "start": "node src/server.ts",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
